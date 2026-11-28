@@ -1,0 +1,25 @@
+:root {
+  --navy: #0B1F3A;
+  --navy-light: #1A3A5C;
+  --gold: #D4A017;
+  --gold-light: #F0C14B;
+  --green: #25D366;
+  --red: #EF4444;
+
+  --bg: #F8F9FB;
+  --card: #FFFFFF;
+  --text: #0F172A;
+  --text-muted: #64748B;
+  --border: #E2E8F0;
+
+  --r-card: 16px;
+  --r-btn: 12px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 16px rgba(11,31,58,0.08);
+  --shadow-lg: 0 10px 30px rgba(11,31,58,0.12);
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
