@@ -1,1 +1,1 @@
-export default function JobsPage() { return <div className='p-6'>Jobs coming soon.</div> }
+export default function JobsPage() { return <div>Jobs coming soon</div> }
